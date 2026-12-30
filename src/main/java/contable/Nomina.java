@@ -1,7 +1,7 @@
 /*   */ package contable;
 /*   */ public class Nomina {
 /*   */   public static double calcular(double sueldo, double aporte) {
-/* 4 */     return sueldo + aporte;
+/* 4 */     return sueldo - aporte;
 /*   */   }
 /*   */ }
 

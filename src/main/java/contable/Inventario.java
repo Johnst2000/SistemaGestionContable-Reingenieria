@@ -1,7 +1,7 @@
 /*   */ package contable;
 /*   */ public class Inventario {
 /*   */   public static double calcular(double stock, double vendidos) {
-/* 4 */     return stock + vendidos;
+/* 4 */     return stock - vendidos;
 /*   */   }
 /*   */ }
 

@@ -1,7 +1,7 @@
 /*   */ package contable;
 /*   */ public class Descuentos {
 /*   */   public static double calcular(double precio, double porcentaje) {
-/* 4 */     return precio + precio * porcentaje / 100.0D;
+/* 4 */     return precio - precio * porcentaje / 100.0D;
 /*   */   }
 /*   */ }
 

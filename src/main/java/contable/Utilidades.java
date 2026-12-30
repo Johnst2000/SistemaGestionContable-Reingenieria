@@ -1,7 +1,7 @@
 /*   */ package contable;
 /*   */ public class Utilidades {
 /*   */   public static double calcular(double ingresos, double gastos) {
-/* 4 */     return ingresos + gastos;
+/* 4 */     return ingresos - gastos;
 /*   */   }
 /*   */ }
 
